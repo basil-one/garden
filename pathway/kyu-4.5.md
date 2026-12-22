@@ -29,7 +29,7 @@ Ushirotori Kokyunage
 
 Ryotetori Kaitenage
 
-In Ryotetori, uke holds both wrists. These demonstrations show the single-wrist variations of Katatetori Kaitenage from [6.5 Kyu](./kyu-6.5).
+In Ryotetori, uke grabs both wrists. The technique is similar to the single-wrist Katatetori Kaitenage shown below.
 
 * [Uchi Omote](https://www.youtube.com/watch?v=NSRQDTi7FW8)
 * [Uchi Ura](https://www.youtube.com/watch?v=3BkSQVcdmXU)
