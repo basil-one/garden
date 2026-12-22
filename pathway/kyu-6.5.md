@@ -19,13 +19,12 @@ description: 🥋🔵
 
 [Yokomenuchi Kokyunage](https://www.youtube.com/watch?v=j31sQA3xSKA)
 
-[Katatetori Kaitennage Irimi](https://youtu.be/K6FMIZUtHQE?si=sODi88-_8_2H3Skr)
+Katatetori Kaitenage
 
-[Katatetori Kaitennage Uchi](http://youtu.be/Dd6PsKCIW2E)
-
-[Katatetori Kaitennage Soto](https://www.youtube.com/watch?v=owR55jYiTdE)
-
-[Katatetori Kaitennage Tenkan](https://www.youtube.com/watch?v=9UTulCYqKp0)
+* [Uchi Omote](https://www.youtube.com/watch?v=NSRQDTi7FW8)
+* [Uchi Ura](https://www.youtube.com/watch?v=3BkSQVcdmXU)
+* [Soto](https://www.youtube.com/watch?v=qjZBnYD4UHg)
+* [Double Irimi](https://www.youtube.com/watch?v=K6FMIZUtHQE)
 
 [Ushirokatatori Kokyunage](https://youtu.be/vopP4xjGwks)
 

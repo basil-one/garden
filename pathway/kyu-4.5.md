@@ -10,9 +10,11 @@ description: 🥋🟣
 
 Kata Ashiage
 
-* TODO
+* Raise one leg with the foot pointing down. Extend the hand forward with the fingers pointing down.
 
-[Kamae with Bokan](https://www.youtube.com/watch?v=8oSbNydbSoE)
+<!-- Future video reference for Kata Ashiage (2nd Kyu) at Aikido of Northwest Kansas, currently a placeholder. https://aikidoofnorthwestkansas.com/adult-ranks/ -->
+
+[Kamae with Bokken](https://www.youtube.com/watch?v=8oSbNydbSoE)
 
 ### Response Techniques
 
@@ -22,11 +24,19 @@ Katatori Kokyunage
 
 Ushirotori Kokyunage
 
-* TODO
+* [Omote](https://www.youtube.com/watch?v=EHMUo7WNUU4)
+* [Ura](https://www.youtube.com/watch?v=sx1cLjYD8T0)
 
 Ryotetori Kaitenage
 
-* TODO
+In Ryotetori, uke grabs both wrists. The technique is similar to the single-wrist Katatetori Kaitenage shown below.
+
+* [Uchi Omote](https://www.youtube.com/watch?v=NSRQDTi7FW8)
+* [Uchi Ura](https://www.youtube.com/watch?v=3BkSQVcdmXU)
+* [Soto](https://www.youtube.com/watch?v=qjZBnYD4UHg)
+* [Double Irimi](https://www.youtube.com/watch?v=K6FMIZUtHQE)
+
+<!-- Future video references for Ryotetori Kaitennage (3rd Kyu) at Aikido of Northwest Kansas, currently placeholders. https://aikidoofnorthwestkansas.com/adult-ranks/ -->
 
 ### Belt Testing
 
